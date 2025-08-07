@@ -1,0 +1,46 @@
+[
+  {"text": "Pancake", "size": "larger", "weight": "bold"},
+
+  {"text": "＜スタッフ＞", "size": "large", "weight": "bold", "marginTop": "50px"},
+
+    {"text": "システム", "weight": "bold", "marginTop": "10px"},
+      "*****",
+
+    {"text": "シナリオ", "weight": "bold", "marginTop": "10px"},
+      "Kotone Fami",
+
+    {"text": "グラフィック", "weight": "bold", "marginTop": "10px"},
+      "*****",
+      "*****",
+
+    {"text": "サウンド", "weight": "bold", "marginTop": "10px"},
+      "Kotone Fami",
+
+  {"text": "＜素材＞", "size": "large", "weight": "bold", "marginTop": "50px"},
+
+    {"text": "テクスチャ", "weight": "bold", "marginTop": "10px"},
+      "Poly Haven",
+      {"type": "link", "text": "https://polyhaven.com/textures", "size": "small", "marginLeft": "5px", "href": "https://polyhaven.com/textures"},
+
+    {"text": "サウンド", "weight": "bold", "marginTop": "10px"},
+      "On-Jin 〜音人〜",
+      {"type": "link", "text": "https://on-jin.com", "size": "small", "marginLeft": "5px", "href": "https://on-jin.com"},
+      "無料効果音で遊ぼう！",
+      {"type": "link", "text": "https://taira-komori.jpn.org", "size": "small", "marginLeft": "5px", "href": "https://taira-komori.jpn.org"},
+
+    {"text": "ライブラリ", "weight": "bold", "marginTop": "10px"},
+      "Electron",
+      {"type": "link", "text": "https://electronjs.org", "size": "small", "marginLeft": "5px", "href": "https://electronjs.org"},
+      "Three.js",
+      {"type": "link", "text": "https://threejs.org", "size": "small", "marginLeft": "5px", "href": "https://threejs.org"},
+
+  {"text": "＜テストプレイ＞", "size": "large", "weight": "bold", "marginTop": "50px"},
+
+    "*****",
+
+  {"text": "＜制作＞", "size": "large", "weight": "bold", "marginTop": "50px"},
+
+    {"type": "image", "src": "textures/misc/kotonone.png", "width": "50px", "height": "50px", "marginLeft": "10px"},
+    "Kotonone",
+    {"type": "link", "text": "https://kotonone.cf", "size": "small", "marginLeft": "5px", "href": "https://kotonone.cf"}
+]

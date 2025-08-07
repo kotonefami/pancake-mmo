@@ -1,0 +1,57 @@
+{
+  "name": "Pancake",
+  "version": "2022.05.30",
+  "description": "魔法少女系MMORPG",
+  "author": {
+    "name": "Kotone Fami",
+    "email": "fami@ktnfm.com",
+    "url": "https://ktnfm.com/@fami"
+  },
+  "contributors": [
+    {
+      "name": "*****",
+      "email": "",
+      "url": "https://kotonone.cf/members/*****"
+    },
+    {
+      "name": "*****",
+      "email": "",
+      "url": "https://kotonone.cf/members/*****"
+    }
+  ],
+  "main": "app.js",
+  "private": true,
+  "scripts": {},
+  "license": "proprietary",
+  "devDependencies": {
+    "electron": "^24.3.0",
+    "electron-builder": "^23.6.0",
+    "fs-extra": "^10.1.0",
+    "javascript-obfuscator": "^4.0.0",
+    "play-sound": "^1.1.5"
+  },
+  "build": {
+    "appId": "net.ktnfm.pancake",
+    "files": [
+      {
+        "from": "./",
+        "to": "./",
+        "filter": "!**/original_files/*"
+      }
+    ],
+    "mac": {
+      "target": "dmg",
+      "icon": "icon.png"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "icon.png"
+    },
+    "directories": {
+      "output": "build"
+    }
+  },
+  "dependencies": {
+    "glob": "^8.0.3"
+  }
+}

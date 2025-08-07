@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Pancake マップエディター</title>
+  </head>
+  <body>
+    <div class="overlay" id="drop">OBJファイル と MTLファイル をドロップしてください</div>
+    <div id="config" class="">
+      <div id="map_detail">
+        <input type="number" id="map_id" min="0" max="65535" placeholder="マップID">
+        <input type="text" id="map_name" placeholder="マップ名">
+        <button type="button" id="map_save">保存</button>
+      </div>
+      <div id="map_config">
+        <input type="number" id="bgm_id" min="0" max="255" placeholder="BGM">
+      </div>
+      <div id="save_config">
+        <!-- <input type="number" id="map_entry_ratio" min="0" max="1" step="0.1" placeholder="侵入禁止オブジェクト割合">
+        <button type="button" id="map_entry_ratio_help">?</button> -->
+      </div>
+    </div>
+    <div class="information">
+      <span id="mesh">OBJファイル と MTLファイル をドロップしてください</span>
+      <span id="description">[F] 床</span>
+    </div>
+    <span id="position"></span>
+    <script src="../../libraries/three.min.js"></script>
+    <script src="../../libraries/mmdparser.js"></script>
+    <script src="../../libraries/MMDToonShader.js"></script>
+    <script src="../../libraries/MMDLoader.js"></script>
+    <script src="../../libraries/OBJLoader.js"></script>
+    <script src="../../libraries/MTLLoader.js"></script>
+    <script src="../../libraries/stats.modified.js"></script>
+    <script src="../../libraries/OrbitControls.js"></script>
+    <script src="../../scripts/core.js"></script>
+    <script src="../../scripts/loader.js"></script>
+    <script src="../../scripts/setting.js"></script>
+    <script src="../../scripts/theme.js"></script>
+    <script src="../../scripts/locale.js"></script>
+    <script src="../../scripts/cursor.js"></script>
+    <script src="../../scripts/sound.js"></script>
+    <script src="rendering.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

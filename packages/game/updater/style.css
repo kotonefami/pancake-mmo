@@ -1,0 +1,90 @@
+:root {
+    --banner-height: 200px;
+    --iframe-height: 300px;
+    --buttons-height: 50px;
+    --buttons-padding: 20px;
+}
+
+@font-face {
+    font-family: "KaiseiHarunoUmi";
+    src: url(fonts/KaiseiHarunoUmi-Regular.ttf);
+}
+
+html, body {
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+    app-region: drag;
+}
+body > img {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: var(--banner-height);
+    pointer-events: none;
+    user-select: none;
+}
+body > iframe {
+    position: absolute;
+    top: var(--banner-height);
+    width: 100%;
+    height: calc(var(--iframe-height) - 4px);
+    margin: 0px;
+    background-color: #ffffff;
+    app-region: none;
+}
+body > div {
+    background: linear-gradient(90deg, #ffffff, #ffe47a);
+    position: absolute;
+    top: calc(var(--banner-height) + var(--iframe-height));
+    width: calc(100% - var(--buttons-padding) * 2);
+    padding: var(--buttons-padding);
+    height: var(--buttons-height);
+}
+div.buttons {
+    display: flex;
+    justify-content: space-around;
+}
+button {
+    border: none;
+    outline: none;
+    height: 100%;
+    padding: 0px 30px;
+    border-radius: 10px;
+    box-shadow: inset 0px 0px 0px 1px #a38300, inset 0px 0px 5px 0px #997a00;
+    cursor: pointer;
+    color: #665200;
+    font-family: "KaiseiHarunoUmi";
+    font-size: 18px;
+    user-select: none;
+    app-region: none;
+    min-width: 150px;
+}
+button#start {
+    background: #fff8dd url(start.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+button#quit {
+    background: #fff8dd url(quit.png);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+button:active {
+    filter: brightness(95%);
+}
+
+.progress_background {
+    width: 100%;
+    height: 12px;
+    border-radius: 8px;
+    background-color: #aaaaaa;
+}
+.progress_background > div {
+    width: 0%;
+    height: 100%;
+    background-color: #ffcc00;
+    border-radius: 8px;
+}

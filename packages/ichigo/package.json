@@ -1,0 +1,20 @@
+{
+  "scripts": {
+    "start": "node server.js"
+  },
+  "name": "pancake-ichigo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Pancake Server for Node.js",
+  "main": "ichigo.js",
+  "dependencies": {
+    "mysql": "^2.18.1",
+    "ws": "^8.8.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "Pancake"
+  ],
+  "author": "Kotone Fami",
+  "license": "Unlicensed"
+}
